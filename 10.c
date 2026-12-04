@@ -1,0 +1,12 @@
+//Find remainder when first number is divide by second number 
+#include <stdio.h>
+
+int main(){
+    int a,b,rem;
+    scanf("%d %d",&a,&b);
+    rem=a%b;
+    printf("%d",rem);
+
+
+    return 0;
+}
